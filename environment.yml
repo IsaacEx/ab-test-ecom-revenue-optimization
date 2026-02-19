@@ -1,0 +1,16 @@
+name: ecom_ab_test
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pandas=3.0.0
+  - numpy=2.4
+  - pyarrow=23.0
+  - matplotlib=3.10
+  - seaborn=0.13
+  - plotly=6.5
+  - scipy=1.17
+  - jupyterlab=4.5
+  - python-kaleido
+  - pytest=8.0
+  - statsmodels>=0.14
